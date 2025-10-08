@@ -1,0 +1,40 @@
+Cooker Operator,,,,,
+Task ID,Task Category,Task Description,Frequency,Status ( /  / N/A),Remarks/Notes
+CO-001,Pre-Operation,Inspect cooker vessel for cleanliness,Daily (Start),,
+CO-002,Pre-Operation,"Check steam inlet valves, pressure gauges and temp sensors",Daily (Start), ,
+CO-003,Pre-Operation,Verify water level and flow control systems,Daily (Start),,
+CO-004,Pre-Operation,Confirm raw material availability and recipe sheet,Daily,,
+CO-005,Pre-Operation,Test safety valves and emergency shut-off systems,Weekly,,
+CO-006,Pre-Operation,"Power on air compressor,  elevator, pneumatic gates, conveyors",Daily (Start), , 
+CO-007,Cooking Operations,Load ingredients as per recipe and batch ID,Per Batch,,Batch ID
+CO-008,Cooking Operations,Monitor cooking temperature and duration,Continuous,,Log readings
+CO-009,Cooking Operations,Stir/agitate contents for uniform heating,As Needed,,
+CO-010,Cooking Operations,Adjust steam flow or heat source,As Needed,,
+CO-011,Cooking Operations,Record batch start/end times and temperature logs,Per Batch,,Timestamp
+CO-012,Cooking Operations,Ensure hopper sensor and cooling conveyor are functioning,Daily,,
+CO-013,Quality Control,Collect samples for lab testing,Per Batch,,Sample ID
+CO-014,Quality Control,Check cooked product consistency and color,Per Batch,,QC remarks
+CO-015,Quality Control,Log deviations and corrective actions,As Needed,,Issue ID
+CO-016,Quality Control,Follow HACCP and FSSAI protocols,Continuous,,Checklist ref.
+CO-017,Post-Operation,Drain and clean cooker vessel,Daily (End),,Cleaning agent used
+CO-018,Post-Operation,Sanitize all contact surfaces and utensils,Daily (End),,
+CO-019,Post-Operation,Shut down steam and auxiliary systems safely,Daily (End),,
+CO-020,Post-Operation,Refill cleaning agents and update sanitation log,Weekly,,
+CO-021,Post-Operation,Report equipment faults or maintenance needs,As Needed,,Maintenance ticket ID
+CO-022,Team Coordination,Attend shift briefing/handover meeting,Daily,,Notes from meeting
+CO-023,Team Coordination,Communicate batch status to flaker/packing operator,Per Batch,,Receiver name
+CO-024,Team Coordination,Submit daily checklist and batch report to supervisor,Daily,,Communication mode
+,,,,,
+,,,,,
+Cooker Helper,,,,,
+ Cooker Helper Report – [DD-MM-YYYY],,,,,
+,,,,,
+1. Cooker cleaned: ,,,,,
+2. Raw materials confirmed:  ,,,,,
+3. Steam valves checked: ,,,,,
+4. Batch loading assisted: ,,,,,
+5. Stirring support: ,,,,,
+6. Cleaning done: ,,,,,
+7. Report submitted: ,,,,,
+,,,,,
+Remarks: [Any issues, delays, or observations],,,

@@ -1,0 +1,395 @@
+Id,EmployeeCode,EmployeeName,MobileNumber,Grade,Section,EmploymentType,Status
+3,1000,BASAVARAJU,9538365533,SUPERVISOR,Management,Permanent,working
+4,1001,JAFFER,8971785377,SUPERVISOR,Management,Permanent,working
+,1002,Ravi Kiran H N,,,,Permanent,Resigned
+,1003,Rashmi . K,,,,Permanent,Resigned
+,1004,Swathi. H,,,,Permanent,Resigned
+,1005,Nagaraju M,,,,Permanent,Resigned
+,1006,Shankarappa,,,,Permanent,Resigned
+,1007,Somashekar,,,,Permanent,Resigned
+5,1008,NILAMMA,9740553184,HELPER,Housekeeping,Permanent,working
+,1009,Bhabhor Ashokbhai,,,,Permanent,Resigned
+,1010,SHRUTHI H,,,,Permanent,Resigned
+,1011,CHAYA,,,,Permanent,Resigned
+,1012,SHSHAPPA,,,,Permanent,Resigned
+,1013,PUSHPALATHA B S,,,,Permanent,Resigned
+,1014,MONIKA J,,,,Permanent,Resigned
+,1015,Nagaraja TR,,,,Permanent,Resigned
+6,1016,CHAITRA M INGALAGI,6360728109,,,Permanent,working
+,1017,K.RANGASWAMAIAH,,,,Permanent,Resigned
+,1018,TULASI NARAYAN,,,,Temporary,Resigned
+,1019,RAHUL ORANG,,,,Temporary,Resigned
+,1020,ABHISHEK,,,,Temporary,Resigned
+,1021,ARUP NATH,,,,Permanent,Resigned
+,1022,PRALAHAD KUMAR SHARMA,,,,Temporary,Resigned
+,1023,BALDEV,,,,Permanent,Resigned
+,1024,NARASIMHA MURTHY,,,,Permanent,Resigned
+,1025,NAGARAJAPPA,,,,Permanent,Resigned
+,1026,PRADIP BORO,,,,Permanent,Resigned
+,1027,SWAPAN GOORTH,,,,Permanent,Resigned
+,1028,PAVITRA C,,,,Permanent,Resigned
+,1029,SIMON MINJUR,,,,Temporary,Resigned
+,1030,MAHENDRA,,,,Temporary,Resigned
+,1031,RABICHAND,,,,Temporary,Resigned
+,1032,NITESH CHHETRY,,,,Temporary,Resigned
+,1033,DINESH SECUIRTY FIELD OFFICER,,,,Permanent,Resigned
+,1034,ANGEL DAS,,,,Temporary,Resigned
+,1035,BIVEK KUMAR,,,,Permanent,Resigned
+,1036,PANKAJ KUMAR,,,,Temporary,Resigned
+,1037,PAVEN KUMAR KURVETI,,,,Temporary,Resigned
+,1038,DHARMARAJAN GOGOI,,,,Temporary,Resigned
+,1039,VENKATACHALAIAH B S,,,,Temporary,Resigned
+,1040,BIKAS DAS,,,,Temporary,Resigned
+,1041,RATHNA M R,,,,Trainee,Resigned
+,1042,NANDINI D K,,,,Trainee,Resigned
+,1043,RITESH JIYALAL MARAVI,,,,Temporary,Resigned
+,1044,SOMASHEKARA B G,,,,Temporary,Resigned
+,1045,ABINASH TANTI,,,,Temporary,Resigned
+,1046,BISHAL CHAKRABARTY,,,,Temporary,Resigned
+,1047,BAGH,,,,Permanent,Resigned
+,1048,JANUL SANGA,,,,Temporary,Resigned
+,1049,RANGASHWMAIAH L M,,,,Permanent,Resigned
+,1050,KRISHNAPPA,,,Security,Permanent,Resigned
+,1051,SIDDALINGAIAH,,,,Permanent,Resigned
+,1052,L T SHASHIKUMAR,,,,Temporary,Resigned
+,1053,SATHISH M,,,,Permanent,Resigned
+7,1054,GOVINDARAJU,8095275657,GUARD,Security,Permanent,working
+,1055,PANDURANGAPPA,,,,Trainee,Resigned
+,1056,TRILOCHANA PATRA,,,,Permanent,Resigned
+,1057,RAVI KUMAR G,,,,Permanent,Resigned
+8,1058,JANARDHANA R,9611420500,GUARD,Security,Temporary,working
+,1059,JAY KHUBAHADUR RAWAT,,,,Temporary,Resigned
+,2004,Girish R.S.,,,,Permanent,Resigned
+,2005,Anand K,,,,Permanent,Resigned
+,2006,Shivakumar.S,,,,Permanent,Resigned
+,2007,Mohammed Irfan,,,,Permanent,Resigned
+,2008,Vivek Gouda,,,,Permanent,Resigned
+,2009,RAGHU C,,OPERATOR,,Trainee,Resigned
+,2012,ANUP H K,,,,Trainee,Resigned
+,2013,SHASHI KUMAR G N,,,,Permanent,Resigned
+,2014,KIRANA H K,,,,Permanent,Resigned
+,3001,AJIT KUMAR,,,,Permanent,Resigned
+,3002,BINOD KUMAR,,,,Permanent,Resigned
+,3003,BINOD PRASAD,,HELPER,,Permanent,Resigned
+,3004,Bittu Kumar,,,,Permanent,Resigned
+,3005,Chote Lal Parsad,,,,Permanent,Resigned
+,3006,Deena Matho,,,,Permanent,Resigned
+,3007,Deepak Dubey,,,,Permanent,Resigned
+,3008,Dharmendra  Prasad,,,,Permanent,Resigned
+,3009,Guddu Kumar,,,,Permanent,Resigned
+,3010,Harilal Prasad,,,,Permanent,Resigned
+,3011,JAGDISH BHAGAT,,,,Permanent,Resigned
+,3012,KRISHNA KUMAR,,,,Permanent,Resigned
+,3013,Lalbabu Sah,,,,Permanent,Resigned
+,3014,Mithlesh Kumar,,,,Permanent,Resigned
+,3015,Mithlesh Kumar (N),,,,Permanent,Resigned
+,3016,Mukesh Sah,,,,Permanent,Resigned
+9,3017,MUNNA KUMAR ,9771853747,HELPER,LU,Permanent,working
+,3018,Munna Sah,,,,Permanent,Resigned
+,3019,NIRAJ KUMAR,,,,Permanent,Resigned
+,3020,PINTU KUMAR PANDEY,,,,Permanent,Resigned
+,3021,Raj Kumar Mahato,,,,Permanent,Resigned
+10,3022,RAJESH MAHATO,8884031172,HELPER,LU,Permanent,working
+,3023,Rajeshwar Bhagat,,,,Permanent,Resigned
+,3024,Raju Kumar,,,,Permanent,Resigned
+11,3025,RAKESH MAHATO,9113041843,OPERATOR,Boiler,Permanent,working
+,3026,Ranjit Kumar,,,,Permanent,Resigned
+12,3027,RINTU KUMAR,9523589358,HELPER,LU,Permanent,working
+,3028,Saheb Prasad,,,,Permanent,Resigned
+,3029,Shyam kant Dubey,,,,Permanent,Resigned
+13,3030,SANDESH PRASAD,9128206591,OPERATOR,LU,Permanent,working
+,3031,SANDIP KUMAR S,,,,Permanent,Resigned
+14,3032,SANTOSH BHAGAT,8709331270,HELPER,LU,Permanent,working
+,3033,Shashi Kumar,,,,Permanent,Resigned
+,3034,Shashibhusan Kumar,,,,Permanent,Resigned
+,3035,Shatrudhan Prasad,,HELPER,,Permanent,Resigned
+,3036,Shiv Kumar,,,,Permanent,Resigned
+,3037,Bhabhor Ramsubhai,,,,Permanent,Resigned
+,3038,Bhabhor Mukeshbhai,,,,Permanent,Resigned
+,3039,Vikash Kumar Thakur,,,,Permanent,Resigned
+,3040,Om Prakesh Prasad,,,,Permanent,Resigned
+,3041,Ajit Kumar (new),,,,Permanent,Resigned
+,3042,Gajendra Kumar,,,,Permanent,Resigned
+,3043,Ladu Kumar,,,,Permanent,Resigned
+,3044,Mantu Sah,,,,Permanent,Resigned
+,3045,Aklu Miya,,,,Permanent,Resigned
+,3046,Satish Kumar,,,,Permanent,Resigned
+,3047,MUJAHAL HALM,,,,Permanent,Resigned
+15,3048,ARVIND KUMAR,9955774069,OPERATOR,Flaker,Permanent,working
+16,3049,CHANDAN KUMAR,8660305148,OPERATOR,Flaker,Permanent,working
+,3050,Mahanth Baitha,,,,Permanent,Resigned
+,3051,RAJANI KANT RAM,,,,Permanent,Resigned
+,3052,ADITYA KUMAR,,,,Permanent,Resigned
+,3053,DHIRAJ KUMAR TIWARI,,,,Permanent,Resigned
+,3054,DHARMENDRA KUMAR TIWARI,,,,Permanent,Resigned
+,3055,JHUNJHUN TIWARI,,,,Permanent,Resigned
+,3056,TUFAN KUMAR DUBEY,,,,Permanent,Resigned
+,3057,NANDLAL SAH,,,,Permanent,Resigned
+,3058,RANJAN KUMAR,,,,Permanent,Resigned
+,3059,MITHUN TIWARI,,,,Permanent,Resigned
+17,3060,RAVI KUMAR,7022952898,HELPER,Flaker,Permanent,working
+,3061,BIR BAHADUR MAHATO,,,,Permanent,Resigned
+,3062,ANU KUMAR,,,,Permanent,Resigned
+,3063,Rajnish Kumar,,,,Permanent,Resigned
+,3064,Raju sah,,,,Permanent,Resigned
+,3065,Ramilaben,,,,Permanent,Resigned
+,3066,Chandan Kumar (N),,,,Permanent,Resigned
+,3067,Fatima Khatoon,,,,Permanent,Resigned
+,3068,AAKASH SAHU,,OPERATOR,,Permanent,Resigned
+,3069,SONALAL RAM,,,,Permanent,Resigned
+,3070,GULB SAH,,,,Permanent,Resigned
+,3071,BABLU KUMAR,,OPERATOR,,Permanent,Resigned
+,3072,RAJU PRASAD,,,,Permanent,Resigned
+,3073,DINESH KUMAR,,,,Permanent,Resigned
+,3074,AJAY KUMAR,,,,Permanent,Resigned
+18,3075,RAJ KUMAR SING,8904249924,HELPER,LU,Permanent,working
+,3076,RAJBRAT KUMAR,,,,Permanent,Resigned
+,3077,BIPIN KUMAR,,,,Permanent,Resigned
+,3078,NIRANJAN KUMAR,,,,Permanent,Resigned
+,3079,AMIT KUMAR,,,,Trainee,Resigned
+,3080,DILIP KUMAR KHARWAR,,,,Permanent,Resigned
+,3081,RAKESH KUMAR RAJAK,,,,Permanent,Resigned
+,3082,ACHHELAL SAH,,,,Permanent,Resigned
+,3083,VIJAY KUMAR,,,,Permanent,Resigned
+,3084,VARISHTH THAKUR,,,,Permanent,Resigned
+,3085,RINKU TIWARI,,,,Permanent,Resigned
+,3086,RANJAN PRASAD,,,,Permanent,Resigned
+,3087,ADITYA KUMAR,,,,Permanent,Resigned
+,3088,ARJUN KUMAR,,,,Permanent,Resigned
+,3089,OMKAR SAHU,,,,Permanent,Resigned
+,3090,MAHANTH MAHTO,,HELPER,,Permanent,Resigned
+,3091,JITENDRA RAM,,,,Permanent,Resigned
+,3092,BHABHOR NITABEN MUKESHBHAI,,,,Permanent,Resigned
+,3093,MADAN RAM,,,,Permanent,Resigned
+,3094,NAVAL SAH,,,,Permanent,Resigned
+,3095,BHULAN SAH,,,,Permanent,Resigned
+,3096,SANDIPAN KUMAR,,,,Permanent,Resigned
+,3097,SURESH RAY,,,,Permanent,Resigned
+,3098,SUNIL KUMAR,,,,Permanent,Resigned
+,3099,CHANDESHWAR SHRMA,,,,Permanent,Resigned
+,3100,DILIP KUMAR TIWARI,,,,Permanent,Resigned
+,3101,RAJESH KUMAR,,,,Permanent,Resigned
+,3102,OMPRAKASH PRASAD,,,,Permanent,Resigned
+,3103,SURENDRA PATEL,,,,Permanent,Resigned
+,3104,ROHIT KUMAR,,,,Permanent,Resigned
+,3105,DEEPAK KUMAR,,OPERATOR,,Permanent,Resigned
+,3106,BADSAH HUSAIN,,,,Permanent,Resigned
+,3107,SERAJ ALAM,,,,Permanent,Resigned
+,3108,SADAM HUSAIN,,OPERATOR,,Permanent,Resigned
+,3109,PAPU KUMAR SINGH,,,,Permanent,Resigned
+,3110,VIPIN KUMAR,,,,Permanent,Resigned
+,3111,SACHIN KUMAR,,,,Permanent,Resigned
+,3112,RAMBABU KUMAR,,,,Permanent,Resigned
+,3113,PRAVEJ MIYAN,,HELPER,,Permanent,Resigned
+,3114,REYAJUL ALAM,,,,Permanent,Resigned
+,3115,UPENDRA KUMAR,,,,Permanent,Resigned
+,3116,KRISHNA KUMAR S,,,,Permanent,Resigned
+,3117,BHABHOR MANISHABEN ASHOKBHAI,,HELPER,,Permanent,Resigned
+,3118,SANDIP KUMAR M,,,,Permanent,Resigned
+,3119,SACHIN KUMAR R,,,,Permanent,Resigned
+,3120,CHANDESHWAR KUMAR,,HELPER,,Permanent,Resigned
+,3121,RANJAN KUMAR S,,,,Permanent,Resigned
+,3122,MAHESHWAR BHARTI,,,,Permanent,Resigned
+,3123,SUBHASH SAH,,HELPER,,Permanent,Resigned
+,3124,VIKASH KUMAR,,,,Permanent,Resigned
+,3125,TUNNA KUMAR,,,,Permanent,Resigned
+,3126,AMIT KUMAR S,,,,Permanent,Resigned
+,3127,AMIT KUMAR C,,,,Permanent,Resigned
+,3128,ANIL KUMAR,,,,Permanent,Resigned
+,3129,SIPAHI KUMAR,,,,Permanent,Resigned
+,3130,ROHIT KUMAR,,,,Permanent,Resigned
+,3131,RAJ KUMAR,,,,Permanent,Resigned
+,3132,RAMBIHARI PRASAD,,,,Permanent,Resigned
+,3133,RAJU KUMAR,,,,Permanent,Resigned
+,3134,PANNALAL BHATAT,,,,Permanent,Resigned
+,3135,SONALAL KUMAR,,,,Permanent,Resigned
+,3136,RABINANDAN RAM,,,,Permanent,Resigned
+,3137,RATHNESH KUMAR GIRI,,,,Permanent,Resigned
+,3138,SONU KUMAR h,,HELPER,,Permanent,Resigned
+,3139,RAJKISHOR PRASAD,,,,Permanent,Resigned
+,3140,PRADEEP KUMAR,,HELPER,,Permanent,Resigned
+,3141,SATENDRA KUMAR,,,,Permanent,Resigned
+,3142,BIBHUNADEV RAM,,HELPER,,Permanent,Resigned
+19,3143,SANDIP KUMAR,9608604473,HELPER,Cooker,Permanent,working
+20,3144,NAWLALESH KUMAR,9327717412,HELPER,LU,Permanent,working
+,3145,AMOD KUMAR,,,,Permanent,Resigned
+,3146,TAIDIN ALAM,,,,Permanent,Resigned
+,3147,PRADIP KUMAR,,,,Permanent,Resigned
+,3148,SHASHIKANT KUMAR,,,,Permanent,Resigned
+,3149,NAROTTAM SAHOO,,,,Temporary,Resigned
+,3150,ANIL KUMAR,,,,Permanent,Resigned
+,3151,ANAND KUMAR,,,,Permanent,Resigned
+,3152,DURGESH SAHU,,,,Permanent,Resigned
+,3153,SANDIP KUMAR MB,,,,Permanent,Resigned
+,3154,RAKESH KUMAR,,,,Permanent,Resigned
+,3155,VIRENDRA BHAGAT,,,,Permanent,Resigned
+21,3156,KANHAIYA KUMAR ,9972027352,HELPER,Flaker,Permanent,working
+,3157,SHARMA KUMAR,,,,Permanent,Resigned
+,3158,KALIMULLAH ALAM,,,,Permanent,Resigned
+,3159,PRAVESH KUMAR,,,,Permanent,Resigned
+22,3160,CHANDAN KUMAR B,7973509075,OPERATOR,Alapala,Permanent,working
+,3161,MUKESH SAHU,,,,Permanent,Resigned
+,3162,MOHAN KUMAR,,,,Permanent,Resigned
+,3163,KISHAN,,,,Permanent,Resigned
+,3164,SIPAHI KUMAR,,,,Permanent,Resigned
+,3165,ARVIND KUMAR V,,,,Permanent,Resigned
+,3166,VIKAS KUMAR,,,,Permanent,Resigned
+,3167,ANIL DUBEY,,,,Permanent,Resigned
+,3168,DIPAK KUMAR,,,,Permanent,Resigned
+,3169,SANTHOSH SAHU,,,,Permanent,Resigned
+,3170,HADISH ALAM,,,,Permanent,Resigned
+,3171,GOLU KUMAR,,,,Permanent,Resigned
+,3172,MUNIF ALAM,,,,Permanent,Resigned
+,3173,BYAS PRASAD,,,,Permanent,Resigned
+,3174,RAJAN KUMAR,,,,Permanent,Resigned
+,3175,SHAMBU PRASAD,,,,Permanent,Resigned
+,3176,RAJU DAS,,,,Permanent,Resigned
+,3177,BIKKI KUMAR,,,,Permanent,Resigned
+,3178,VIJAY KUMAR,,,,Permanent,Resigned
+,3179,GUDDU KUMAR M,,,,Permanent,Resigned
+,3180,LAKSHAN DHRUV,,,,Permanent,Resigned
+,3181,MANDIP KUMAR,,,,Permanent,Resigned
+23,3182,BABLU KUMAR S,8409110344,HELPER,Packing,Permanent,working
+,3183,RAJAN KUMAR S,,,,Permanent,Resigned
+,3184,DHIRAJ KUMAR,,,,Permanent,Resigned
+,3185,RAHUL KUMAR,,,,Permanent,Resigned
+,3186,ABHISHEK KUMAR SINGH,,,,Permanent,Resigned
+24,3187,UJJVAL KUMAR,7295080639,HELPER,Boiler,Permanent,working
+,3188,CHANDAN KUMAR P,,,,Permanent,Resigned
+,3189,SANTOSH KUMAR,,,,Permanent,Resigned
+,3190,VIKAS KUMAR,,,,Trainee,Resigned
+,3191,VIKASH KUMAR R,,,,Permanent,Resigned
+,3192,SUBHASH MAHTO,,,,Permanent,Resigned
+,3193,CHHATHU DAS,,,,Permanent,Resigned
+,3194,KYAMUDDIN ALAM,,,,Permanent,Resigned
+,3195,PINTI KUMAR,,,,Permanent,Resigned
+,3196,RISHI YADAV,,,,Permanent,Resigned
+,3197,MANISH KUMAR,,,,Permanent,Resigned
+,3198,NIKESH KUMAR,,,,Permanent,Resigned
+,3199,MITHU SINGH,,,,Permanent,Resigned
+,3200,UMAKANTA HARIJAN,,,,Permanent,Resigned
+,3201,DILEEP KUMAR,,,,Permanent,Resigned
+,3202,ISHUK ALAM,,,,Permanent,Resigned
+,3203,MUKESH PRASAD,,,,Permanent,Resigned
+25,3204,RAJ KUMAR ,7907768558,HELPER,Packing,Permanent,working
+,3205,NARESH KUMAR,,,,Permanent,Resigned
+,3206,RAHUL KUMAR,,,,Permanent,Resigned
+,3207,PANKAJ KUMAR,,,,Permanent,Resigned
+,3208,RAMA KUMAR,,,,Permanent,Resigned
+,3209,RAMESH KUMAR SAH,,,,Permanent,Resigned
+,3210,SHAM,,,,Permanent,Resigned
+,3211,KAMLESH YADAV,,,,Trainee,Resigned
+,3212,ALOK YADAV,,,,Permanent,Resigned
+,3213,RAJAN KUMAR,,,,Trainee,Resigned
+26,3214,SURAJ KUMAR,7033262585,HELPER,Cooker,Permanent,working
+,3215,LALBAHADUR DAS,,,,Permanent,Resigned
+,3216,SATENDRA DAS,,,,Temporary,Resigned
+,3217,RAJ KUMAR,,,,Temporary,Resigned
+,3218,RAKESH KUMAR,,,,Permanent,Resigned
+,3219,BABLU KUMAR,,,,Permanent,Resigned
+,3220,SOLANKI CHIMANBHAI BABARBHAI,,,,Permanent,Resigned
+,3221,SANJAYBHAI SOLANKI,,,,Permanent,Resigned
+,3222,MEWALAL SAH,,,,Permanent,Resigned
+,3223,CHANDAN KUMAR RAM,,,,Permanent,Resigned
+,3224,KISHAN KUMAR,,,,Permanent,Resigned
+,3225,YOGI SAH,,,,Permanent,Resigned
+,3226,MANTU KUMAR RAM,,,,Permanent,Resigned
+,3227,BALI KUMAR,,,,Permanent,Resigned
+,3228,SANOJ RAM,,,,Permanent,Resigned
+,3229,NIRAJ KUMAR H,,,,Temporary,Resigned
+27,3230,GAUTAM PRASAD,7339498236,HELPER,NA,Permanent,working
+,3231,SANJEET MAHATO,,,,Permanent,Resigned
+,3232,MANTOSH KUMAR,,,,Permanent,Resigned
+,3233,RAHUL KUMAR,,,,Permanent,Resigned
+,3234,SANTHOSH KUMAR,,,,Permanent,Resigned
+,3235,VIKASH KUMAR,,,,Permanent,Resigned
+,3236,GULSHAN KUMAR,,,,Permanent,Resigned
+,3237,SUDHIR KUMAR,,,,Permanent,Resigned
+,3238,RAJ KUMAR,,,,Permanent,Resigned
+,3239,MANDIP KUMAR,,,,Permanent,Resigned
+,3240,MANOJ KUMAR,,,,Permanent,Resigned
+,3241,HARDU GAN GUNDUA,,,,Permanent,Resigned
+,3242,RAJENDRA HO,,,,Permanent,Resigned
+,3243,ABHI HO,,,,Permanent,Resigned
+,3244,BRIJESH KUMAR,,,,Permanent,Resigned
+,3245,RAMESH,,,,Permanent,Resigned
+,3246,RAVI SHANKAR KUMAR,,,,Permanent,Resigned
+,3247,BRIJ KISHOR PASWAN,,,,Permanent,Resigned
+,3248,DILIP KUMAR,,,,Permanent,Resigned
+,3249,RAKESH KUMAR CHOURAIYA,,,,Permanent,Resigned
+,3250,SOLANKI KARANKUMAR,,,,Permanent,Resigned
+,3251,RAJESH PASWAN,,,,Permanent,Resigned
+,3252,DURGA CHARAN SAMAD,,,,Trainee,Resigned
+,3253,KEDARA TIU,,,,Permanent,Resigned
+,3254,GORA BANARA,,,,Trainee,Resigned
+,3255,RASAN HO,,,,Trainee,Resigned
+,3256,MAJHI SAMAD,,,,Trainee,Resigned
+,3257,GUDIA BIRWA,,,,Permanent,Resigned
+,3258,INDRA HO,,,,Permanent,Resigned
+,3259,BARNABASA PURTI,,,,Permanent,Resigned
+,3260,RASIKA GUNDUA,,,,Permanent,Resigned
+,3261,MIRTHUNJAY KUMAR,,,,Permanent,Resigned
+,3262,BIJAY HO,,,,Permanent,Resigned
+,3263,SAMA HO,,,,Permanent,Resigned
+,3264,ABHISHEK KUMAR,,,,Permanent,Resigned
+,3265,JALIA SINGH,,,,Permanent,Resigned
+,3266,KUMUD PASWAN,,,,Permanent,Resigned
+,3267,AJIT YADAV,,,,Permanent,Resigned
+,3268,SHATRUGHANA MUNDUYA,,,,Permanent,Resigned
+,3269,LENGA BANRA,,,,Permanent,Resigned
+,3270,NAGA MAHATO,,,,Permanent,Resigned
+,3271,MUNNA YADAV,,,,Permanent,Resigned
+,3272,KUNDAN KUMAR,,,,Permanent,Resigned
+,3273,IJAHAR MIYAN,,,,Permanent,Resigned
+,3274,SHALINDRA KUMAR,,,,Permanent,Resigned
+,3275,KASHI MANJHI,,,,Permanent,Resigned
+,3276,KRISHNA KUMAR,,,,Temporary,Resigned
+,3277,ROSHAN KUMAR,,,,Temporary,Resigned
+,3278,RIVI KISHAN,,,,Temporary,Resigned
+,3279,SUNIL KUMAR,,,,Permanent,Resigned
+,3280,MANTU PATEL,,,,Permanent,Resigned
+,3281,NANURAM KHUNTIA,,,,Permanent,Resigned
+,3282,ARMON ALAM,,,,Permanent,Resigned
+,3283,MUKESH KUMAR,,,,Permanent,Resigned
+,3284,VIJAY SAHANI,,,,Permanent,Resigned
+,3285,VINOD PATEL,,,,Permanent,Resigned
+,3286,RENGA HO,,,,Permanent,Resigned
+,3287,JITENDRA KUMAR,,,,Permanent,Resigned
+,3288,ABBAS KUMAR,,,,Permanent,Resigned
+,3289,SANTOSH KUMAR RAM,,,,Permanent,Resigned
+,3290,AJIT MUNDA,,,,Permanent,Resigned
+,3291,KIRIJALBEN BABHUBHAI PARMAR,,,,Permanent,Resigned
+,3292,MELUBHAI ARVINDBHAI MOHANIYA,,,,Permanent,Resigned
+,3293,DAMOR DALSUKBHAI DEVJIBHAI,,,,Permanent,Resigned
+,3294,PAYALBEN DALSUKBHAI DARMOR,,,,Permanent,Resigned
+,3295,PARMAR PAVAN VICHIYABHAI,,,,Permanent,Resigned
+,3296,ANOJ KUMAR,,,,Permanent,Resigned
+,3297,GARAR KUNTIA,,,,Permanent,Resigned
+,3298,VIKKI KUMAR,,,,Permanent,Resigned
+,3299,AMREH KUMAR,,,,Permanent,Resigned
+,3300,MANJIT KUMAR,,,,Permanent,Resigned
+,3301,ROSHAN KUMAR,,,,Temporary,Resigned
+,3302,RAHUL KUMAR,,,,Permanent,Resigned
+,3303,UMESH BHUIYAN,,,,Permanent,Resigned
+,3304,MAHENDRA BHUCIYA,,,,Permanent,Resigned
+,3305,ANITA DEVI,,,,Permanent,Resigned
+,3306,LILA DEVI,,,,Permanent,Resigned
+28,3307,SUNNY KUMAR,9135548293,HELPER,Alapala,Permanent,working
+,3308,ANKUSH RAJ,,,,Permanent,Resigned
+,3309,KANHAIYA KUMAR 1873,,,,Permanent,Resigned
+,3310,SUSHANT KUMAR,,,,Permanent,Resigned
+,3311,SUNIL KUMAR,,,,Permanent,Resigned
+,3312,USHA DEVI,,,,Permanent,Resigned
+,3313,KARINA KHATOON,,,,Permanent,Resigned
+29,3314,BAHARANGI KUMAR,8264996328,HELPER,Alapala,Permanent,working
+30,3315,YOGENDRA RAM,8197319075,HELPER,Packing,Permanent,working
+,3316,SONU KUMAR,,,,Permanent,Resigned
+31,3317,ROHIT KUMAR,7360983250,HELPER,Cooker,Permanent,working
+,3318,VIJENDRA GIRI,,,,Permanent,Resigned
+32,3319,SANDEEP KUMAR ,8709977189,HELPER,Packing,Permanent,working
+,3320,REKHA MAHTO,,,,Permanent,Resigned
+,3321,SABIN SNERPA,,,,Permanent,Resigned
+33,3322,RAJ KUMAR 7890,8539837591,HELPER,Packing,Permanent,working
+34,3323,RAHAMAT MIYA,7204413812,HELPER,Boiler,Permanent,working
+,3324,PRAMOD PRASAD,,,,Permanent,Resigned
+,3325,SYED ALAM,,,,Permanent,Resigned
